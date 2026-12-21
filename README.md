@@ -53,5 +53,3 @@ Las pruebas se ejecutan en cada commit. El archivo `.github/workflows/hexlet-che
 ### Brain Progression
 [![asciicast](https://asciinema.org/a/GCo766N6iQRW6cgc.svg)](https://asciinema.org/a/GCo766N6iQRW6cgc)
 
-### Brain Prime
-[![asciicast](https://asciinema.org)](https://asciinema.org)
