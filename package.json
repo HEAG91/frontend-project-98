@@ -2,26 +2,30 @@
   "name": "@hexlet/code",
   "version": "1.0.0",
   "description": "[![hexlet-check](https://github.com/HEAG91/frontend-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/HEAG91/frontend-project-98/actions)",
-  "main": "index.js",
-  "bin": {
-    "brain-games": "bin/brain-games.js"
+  "keywords": [],
+  "homepage": "https://github.com/HEAG91/frontend-project-98#readme",
+  "bugs": {
+    "url": "https://github.com/HEAG91/frontend-project-98/issues"
   },
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "license": "ISC",
+  "author": "",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/HEAG91/frontend-project-98.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/HEAG91/frontend-project-98/issues"
+  "bin": {
+    "brain-games": "bin/brain-games.js"
   },
-  "homepage": "https://github.com/HEAG91/frontend-project-98#readme",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
     "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0"
   }
 }
