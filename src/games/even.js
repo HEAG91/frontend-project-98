@@ -4,7 +4,8 @@ const DESCRIPTION = 'Responde "yes" si el número es par, de lo contrario respon
 
 const isEven = (number) => number % 2 === 0;
 
-const getRandomNumber = (min = 1, max = 100) => Math.floor(Math.random() * (max - min + 1)) + min;
+const getRandomNumber = (min = 1, max = 100) =>
+  Math.floor(Math.random() * (max - min + 1)) + min;
 
 const generateRound = () => {
   const questionNumber = getRandomNumber();
