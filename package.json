@@ -14,6 +14,7 @@
     "url": "git+https://github.com/HEAG91/frontend-project-98.git"
   },
   "bin": {
+    "brain-even": "bin/brain-even.js",
     "brain-games": "bin/brain-games.js"
   },
   "type": "module",
