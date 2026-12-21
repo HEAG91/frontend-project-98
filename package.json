@@ -4,7 +4,7 @@
   "description": "[![hexlet-check](https://github.com/HEAG91/frontend-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/HEAG91/frontend-project-98/actions)",
   "main": "index.js",
   "bin": {
-    "frontend-project-98": "bin/brain-games.js"
+    "brain-games": "bin/brain-games.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -16,9 +16,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/HEAG91/frontend-project-98/issues"
   },
-  "homepage": "https://github.com/HEAG91/frontend-project-98#readme"
+  "homepage": "https://github.com/HEAG91/frontend-project-98#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
 }
