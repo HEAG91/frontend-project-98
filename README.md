@@ -43,3 +43,6 @@ Las pruebas se ejecutan en cada commit. El archivo `.github/workflows/hexlet-che
 
 ### Brain Calc
 [![asciicast](https://asciinema.org/a/NSOg6tFJrbitqDRo.svg)](https://asciinema.org/a/NSOg6tFJrbitqDRo)
+
+### Brain GCD
+[![asciicast](https://asciinema.org/a/NSOg6tFJrbitqDRo.svg)](https://asciinema.org/a/NSOg6tFJrbitqDRo)
