@@ -38,4 +38,8 @@ Las pruebas se ejecutan en cada commit. El archivo `.github/workflows/hexlet-che
 [Códica](https://app.codica.la/) es una escuela de programación: programas de aprendizaje propios con práctica, apoyo de mentores y proyectos reales que quedan en su currículum. Este repositorio es uno de esos proyectos.
 
 ### Brain Even
+
 [![asciicast](https://asciinema.org/a/YSnAil13gV417kza.svg)](https://asciinema.org/a/YSnAil13gV417kza)
+
+### Brain Calc
+[![asciicast](https://asciinema.org/a/NSOg6tFJrbitqDRo.svg)](https://asciinema.org/a/NSOg6tFJrbitqDRo)
