@@ -37,22 +37,13 @@ Las pruebas se ejecutan en cada commit. El archivo `.github/workflows/hexlet-che
 
 [Códica](https://app.codica.la/) es una escuela de programación: programas de aprendizaje propios con práctica, apoyo de mentores y proyectos reales que quedan en su currículum. Este repositorio es uno de esos proyectos.
 
-### Brain Even
+## 🎮 Juegos incluidos (CLI en Node.js)
 
-[![asciicast](https://asciinema.org/a/YSnAil13gV417kza.svg)](https://asciinema.org/a/YSnAil13gV417kza)
+| Comando | Juego | Lógica implementada |
+| :--- | :--- | :--- |
+| `brain-even` | **¿Es par?** | Evaluación de paridad numérica y validación de respuestas. |
+| `brain-calc` | **Calculadora** | Operaciones aritméticas aleatorias (`+`, `-`, `*`). |
+| `brain-gcd` | **Máximo Común Divisor** | Cálculo de MCD mediante el algoritmo de Euclides. |
+| `brain-progression` | **Progresión Aritmética** | Detección de patrones numéricos con un término oculto. |
+| `brain-prime` | **¿Es primo?** | Verificación matemática de números primos. |
 
-### Brain Calc
-[![asciicast](https://asciinema.org/a/NSOg6tFJrbitqDRo.svg)](https://asciinema.org/a/NSOg6tFJrbitqDRo)
-
-
-
-
-### Brain GCD
-[![asciicast](https://asciinema.org/a/ZLcESFqfYxU07Z2O.svg)](https://asciinema.org/a/ZLcESFqfYxU07Z2O)
-
-### Brain Progression
-[![asciicast](https://asciinema.org/a/GCo766N6iQRW6cgc.svg)](https://asciinema.org/a/GCo766N6iQRW6cgc)
-
-
-### Brain Prime
-[![asciicast](https://asciinema.org/a/X1OswGCOWIVrMJBL.svg)](https://asciinema.org/a/X1OswGCOWIVrMJBL)
