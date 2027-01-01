@@ -2,7 +2,8 @@
 
 [![hexlet-check](https://github.com/HEAG91/frontend-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/HEAG91/frontend-project-98/actions)
 
-Colección de 5 juegos interactivos de lógica y matemáticas ejecutables desde la terminal, desarrollados en **JavaScript (Node.js)** bajo arquitectura modular, estándares de código limpio (*linting* con Oxlint) e integración continua.pio.
+Colección de 5 juegos interactivos de lógica y matemáticas ejecutables desde la terminal, desarrollados en **JavaScript (Node.js)** bajo arquitectura modular, estándares de código limpio (*linting* con Oxlint) e integración continua.
+
 
 🎥 **[Ver demostración en terminal (Asciinema)](https://asciinema.org/a/I40Lrk3midkLmNEOmgZErGnY7)**
 
@@ -12,19 +13,16 @@ Colección de 5 juegos interactivos de lógica y matemáticas ejecutables desde 
 
 ## Instalación
 
-<!-- Describa la instalación: clonación, dependencias, variables de entorno -->
 
 ```bash
 git clone https://github.com/HEAG91/frontend-project-98.git
 cd frontend-project-98
+npm install
 ```
 
 ## Uso
 
-<!-- Agregue ejemplos de ejecución y una grabación de asciinema: esto es lo que miran los empleadores -->
-
----
-
+Ejecuta cualquiera de los juegos desde la terminal con: `node bin/brain-even.js`
 <details>
 <summary>Pruebas automáticas de Códica</summary>
 
