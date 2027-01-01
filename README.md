@@ -2,10 +2,9 @@
 
 [![hexlet-check](https://github.com/HEAG91/frontend-project-98/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/HEAG91/frontend-project-98/actions)
 
-Sumérgete en el complejo ecosistema de JavaScript, aprende a configurar tu entorno de trabajo. Hazte amigo del linter (analizador de calidad de código) y del administrador de dependencias npm. Comprende las diferencias entre git y GitHub, trabaja con repositorios externos. Obtén experiencia en la construcción de la arquitectura de una aplicación completa y en la escritura de código limpio.
+Colección de 5 juegos interactivos de lógica y matemáticas ejecutables desde la terminal, desarrollados en **JavaScript (Node.js)** bajo arquitectura modular, estándares de código limpio (*linting* con Oxlint) e integración continua.pio.
 
-Proyecto de aprendizaje de Códica: https://app.codica.la/programs/frontend
-Así debería funcionar: https://asciinema.org/a/l40Lrk3midkLmNEOmgZErGnY7
+🎥 **[Ver demostración en terminal (Asciinema)](https://asciinema.org/a/I40Lrk3midkLmNEOmgZErGnY7)**
 
 ## Stack
 
